@@ -35,6 +35,20 @@ Domyślna konfiguracja korzysta z lokalnego modelu językowego **Ollama** oraz, 
 
 Można też skonfigurować usługi online, takie jak Venice AI, API zgodne z OpenAI czy ElevenLabs. W takim przypadku tekst opowieści lub dane potrzebne do syntezy są przesyłane do wybranego dostawcy. Generowanie ilustracji scen jest opcjonalne, domyślnie wyłączone i wymaga skonfigurowania usługi Venice.
 
+## Orientacyjne wymagania sprzętowe
+
+Poniższe wartości są zaleceniami dla typowej konfiguracji, a nie formalną specyfikacją producenta. W wariancie lokalnym przyjęto domyślny model **Llama 3.1 8B** uruchamiany przez Ollamę. Wariant online nadal wymaga komputera do uruchomienia aplikacji, odtwarzania i przechowywania opowieści — przenosi do API obliczenia modeli, syntezę mowy i generowanie dźwięku.
+
+| Komponent | Modele lokalne (Ollama + Llama 3.1 8B) | Wyłącznie API online |
+|---|---|---|
+| **System operacyjny** | 64-bitowy Windows, macOS lub Linux; lokalny głos SAPI jest dostępny w Windows | 64-bitowy Windows, macOS lub Linux |
+| **Procesor (CPU)** | Co najmniej 4 rdzenie; nowszy procesor wielordzeniowy skróci czas generowania | Co najmniej 2 rdzenie; większość pracy wykonują zdalne usługi |
+| **Pamięć RAM** | 16 GB zalecane; 8 GB może wystarczyć, ale ogranicza komfort pracy z modelem 8B | 8 GB |
+| **Karta graficzna (GPU)** | Opcjonalna; zgodna karta może przyspieszyć lokalne działanie modelu. Bez niej model działa na CPU, zwykle wolniej | Nie jest wymagana; wystarczy zintegrowana grafika |
+| **Wolne miejsce na dysku** | Około 10 GB na aplikację, model (około 5 GB) i pliki historii; kolejne opowieści zajmują dodatkowe miejsce | Około 5 GB na aplikację i pliki historii; kolejne opowieści zajmują dodatkowe miejsce |
+| **Internet** | Potrzebny do instalacji i pobrania modelu; potem generowanie tekstu i dźwięku może działać lokalnie | Wymagany podczas korzystania z usług; potrzebne są konta, klucze API i mogą obowiązywać opłaty dostawców |
+| **Dźwięk** | Głośniki lub słuchawki do odsłuchu | Głośniki lub słuchawki do odsłuchu |
+
 ## Technologie
 
 - **JavaScript i Electron** — aplikacja desktopowa i jej interfejs.
