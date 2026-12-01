@@ -36,6 +36,37 @@ Projekt został napisany z wykorzystaniem JavaScript + HTML.
 
 Eksperymentuj i baw się obserwując chaos w akcji.
 
+## Minimalne Wymagania Systemowe
+
+### Sprzęt
+
+| Komponent | Wymaganie |
+|-----------|-----------|
+| **Procesor** | Intel Core i3-10100 / AMD Ryzen 3 3100 (rekomendowany Intel Core i5-10400 / AMD Ryzen 5 3600) |
+| **Karta graficzna** | NVIDIA GeForce RTX 2060 (rekomendowana RTX 2060 Super) |
+| **RAM** | Minimum 8 GB (rekomendowane 16 GB) |
+| **Dysk** | SSD 256 GB |
+| **Ekran** | 1080p lub wyższa rozdzielczość, im większy, tym lepiej widać szczegóły atraktorów |
+| **Sterowanie** | Mysz lub ekran dotykowy |
+| **Sieć** | Stałe połączenie z internetem (aplikacja działa jako strona internetowa) |
+
+### Oprogramowanie
+
+- **System operacyjny**: Windows 10 lub Windows 11 (64-bit)
+- **Przeglądarka**: aktualny Chrome lub Edge, najlepiej w trybie pełnoekranowym / kiosku
+- **Strona**: [https://attractors.cs-htiew.com/](https://attractors.cs-htiew.com/)
+- **Uprawnienia**: konto z uprawnieniami administratora (instalacja przeglądarki i sterowników, konfiguracja trybu kiosku, wyłączenie usypiania i aktualizacji na czas pokazu)
+
+### Zalecane Warunki
+
+- Duży ekran ustawiony tak, żeby rysunki widzieli też inni zwiedzający
+- Jedna osoba przy sterowaniu w danym momencie
+- Na wypadek problemów z siecią wcześniej otwarta i sprawdzona strona
+
 ## Autor projektu
 
 Damian Kurpiewski - [GitHub](https://github.com/blackbat13) - [Strona osobista](https://blackbat13.github.io/)
+
+---
+
+*Atraktory: piękno ukryte w chaosie!*

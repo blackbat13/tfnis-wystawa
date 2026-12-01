@@ -81,4 +81,10 @@ Szczegółowa instrukcja instalacji i uruchomienia dostępna jest w repozytorium
 
 ---
 
+## Autor projektu
+
+Damian Kurpiewski - [GitHub](https://github.com/blackbat13) - [Strona osobista](https://blackbat13.github.io/)
+
+---
+
 *EmoSymphony - bo muzyka powinna rozumieć Cię, nie odwrotnie.*

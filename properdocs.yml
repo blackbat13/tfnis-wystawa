@@ -91,18 +91,30 @@ markdown_extensions:
   - tables
 extra_javascript:
   - assets/js/mathjax.js
-  - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 nav:
   - 'TFNiS - wystawa': 'index.md'
   - 'Kontakt': 'contact.md'
   - 'Projekty':
     - 'Atraktory - teoria chaosu': 'projects/attractors.md'
-    - 'Labirynt Barw': 'projects/color-the-maze.md'
-    - 'Przestrzeń Transformacji': 'projects/transformation-space.md'
+    - 'Barman': 'projects/barman.md'
+    - 'Big TrackBall': 'projects/big-trackball.md'
+    - 'Bomba Logiczna': 'projects/bomba-logiczna.md'
+    - 'ChargeDrop': 'projects/chargedrop.md'
+    - 'Cyber Circuit: Neon Rush': 'projects/cyber-circuit.md'
     - 'Emo-Symfonia': 'projects/emo-symphony.md'
-    - 'The Old Man': 'projects/the-old-man.md'
+    - 'Hologram': 'projects/hologram.md'
+    - 'HoloScene': 'projects/holoscene.md'
+    - 'Interaktywna Piaskownica': 'projects/interaktywna-piaskownica.md'
+    - 'Interaktywna Plansza Szachowa': 'projects/interaktywna-plansza-szachowa.md'
+    - 'Kontroler RhythmDJ': 'projects/kontroler-rhythmdj.md'
+    - 'Labirynt Barw': 'projects/color-the-maze.md'
+    - 'Menu Gier z Matrycą LED': 'projects/menu-gier-matryca-led.md'
+    - 'Mini Turbo Liga': 'projects/mini-turbo-liga.md'
+    - 'Przestrzeń Transformacji': 'projects/transformation-space.md'
     - 'Simon Says Kinect': 'projects/simon-says-kinect.md'
+    - 'Smart Home': 'projects/smart-home.md'
+    - 'The Old Man': 'projects/the-old-man.md'
   - 'Projekty archiwalne':
     - 'Robot micro:bit': 'archive/microbit-robot.md'
   - 'Pomysły':
