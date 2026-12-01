@@ -36,26 +36,6 @@ theme:
     - search.highlight
     - toc.follow
 extra:
-  # analytics:
-  #   provider: google
-  #   property: G-C12CYH2WNN
-  # feedback:
-  #   title: Czy ta strona była pomocna?
-  #   ratings:
-  #     - icon: material/emoticon-happy-outline
-  #       name: Ta strona była pomocna
-  #       data: 1
-  #       note: >-
-  #         Dziękujemy za opinię!
-  #     - icon: material/emoticon-sad-outline
-  #       name: Tę stronę należy ulepszyć
-  #       data: 0
-  #       note: >- 
-  #         Dziękujemy za opinię!
-  # alternate:
-  #   - name: English
-  #     link: https://tfnis-wystawa.cs-htiew.com
-  #     lang: en
   consent:
     title: Zgoda na ciasteczka
     description: >- 
@@ -91,7 +71,6 @@ markdown_extensions:
   - tables
 extra_javascript:
   - assets/js/mathjax.js
-  - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 nav:
   - 'TFNiS - wystawa': 'index.md'
