@@ -66,9 +66,9 @@ Projekt jest open-source na licencji MIT. Kod, instrukcja instalacji i szczegó�
 
 Aplikację można uruchomić poleceniami `npm install` i `npm start`. Do generowania nowych historii potrzebny jest skonfigurowany model językowy, na przykład lokalny Ollama. Dostępny jest również tryb demonstracyjny z przykładową historią, niewymagający modelu.
 
-## Autor
+## Autor projektu
 
-Damian Kurpiewski — [GitHub](https://github.com/blackbat13) — [Strona osobista](https://blackbat13.github.io/)
+Damian Kurpiewski - [GitHub](https://github.com/blackbat13) - [Strona osobista](https://blackbat13.github.io/)
 
 ---
 

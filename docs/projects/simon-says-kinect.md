@@ -2,6 +2,8 @@
 
 > **Gra ruchowa z sensorami ruchu Kinect v2**
 
+![Simon Says Kinect – sensor Kinect na statywie pod telewizorem, który pokazuje graczy z nałożonymi szkieletami i rozpoznanymi pozami](../assets/simon-says-kinect.jpg)
+
 ---
 
 ## O Projekcie
@@ -77,7 +79,7 @@ Gra wykorzystuje sensor Kinect dla Windows v2, który śledzi całe ciało gracz
 - **System operacyjny**: Windows 10 lub Windows 11 (64-bit)
 - **Kinect SDK**: Microsoft Kinect Runtime v2 (ze strony Microsoftu)
 
-### Zalecane Warunki do Gry
+### Zalecane Warunki
 
 - Dystans od sensora: **2-3 metry**
 - Jasne oświetlenie pomieszczenia
@@ -143,6 +145,12 @@ Projekt wykorzystuje:
 ## Link do projektu
 
 - **Projekt na GitHub**: [https://github.com/blackbat13/simon_says_kinect](https://github.com/blackbat13/simon_says_kinect)
+
+---
+
+## Autor projektu
+
+Damian Kurpiewski - [GitHub](https://github.com/blackbat13) - [Strona osobista](https://blackbat13.github.io/)
 
 ---
 

@@ -37,7 +37,9 @@ Projekt jest zrealizowany w języku Python i opiera się na synergii kilku potę
     - **Główna pętla (`update_frame`):** Funkcja ta, wywoływana co 10 milisekund, stanowi pętlę aplikacji. Przechwytuje klatkę, stosuje wybrany efekt, konwertuje format i wyświetla wynik w oknie Tkinter. Taka struktura zapewnia niemal płynne wideo, które jest postrzegane jako ruchome w czasie rzeczywistym.
     - **Interaktywność:** Suwak jest dynamicznie powiązany z parametrami wybranych efektów. Na przykład, w przypadku "Rybiego Oka", zmiana suwaka natychmiast przelicza wartość `strength` i generuje nowe mapy zniekształcenia, dając użytkownikowi natychmiastową informację zwrotną.
 
-## Wymagania sprzętowe
+## Minimalne Wymagania Systemowe
+
+### Sprzęt
 
 Projekt przetwarza obraz z kamery w rozdzielczości 800 × 600 pikseli i wyświetla go na cały ekran. Podane wartości są orientacyjne i zależą od liczby oraz rodzaju wykonywanych efektów.
 
@@ -55,10 +57,14 @@ Do uruchomienia wymagane są Python 3.8 lub nowszy oraz biblioteki OpenCV, NumPy
 
 Projekt najlepiej działa przy dobrym, równomiernym oświetleniu oraz kamerze ustawionej na wysokości twarzy. Do pracy nie jest wymagany stały dostęp do internetu po pobraniu programu i jego zależności.
 
-### Link do źródeł
+## Link do projektu
 
 [Zobacz kod źródłowy na GitHub](https://github.com/blackbat13/py-camera-exp/blob/main/exp2.py)
 
 ## Autor projektu
 
 Damian Kurpiewski - [GitHub](https://github.com/blackbat13) - [Strona osobista](https://blackbat13.github.io/)
+
+---
+
+*Przestrzeń Transformacji: zmień rzeczywistość jednym kliknięciem!*
