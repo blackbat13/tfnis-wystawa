@@ -37,6 +37,24 @@ Projekt jest zrealizowany w języku Python i opiera się na synergii kilku potę
     - **Główna pętla (`update_frame`):** Funkcja ta, wywoływana co 10 milisekund, stanowi pętlę aplikacji. Przechwytuje klatkę, stosuje wybrany efekt, konwertuje format i wyświetla wynik w oknie Tkinter. Taka struktura zapewnia niemal płynne wideo, które jest postrzegane jako ruchome w czasie rzeczywistym.
     - **Interaktywność:** Suwak jest dynamicznie powiązany z parametrami wybranych efektów. Na przykład, w przypadku "Rybiego Oka", zmiana suwaka natychmiast przelicza wartość `strength` i generuje nowe mapy zniekształcenia, dając użytkownikowi natychmiastową informację zwrotną.
 
+## Wymagania sprzętowe
+
+Projekt przetwarza obraz z kamery w rozdzielczości 800 × 600 pikseli i wyświetla go na cały ekran. Podane wartości są orientacyjne i zależą od liczby oraz rodzaju wykonywanych efektów.
+
+| Komponent | Minimalne wymaganie | Zalecane |
+|---|---|---|
+| **System operacyjny** | 64-bitowy Windows 10 lub nowszy | Windows 11 |
+| **Procesor (CPU)** | Dwurdzeniowy Intel lub AMD, 2.5 GHz | Czterordzeniowy Intel Core i5 / AMD Ryzen 5 lub nowszy |
+| **Pamięć RAM** | 4 GB | 8 GB lub więcej |
+| **Karta graficzna (GPU)** | Nie jest wymagana do podstawowych efektów | Zintegrowana lub dedykowana karta obsługująca płynne wyświetlanie 800 × 600 wideo |
+| **Kamera** | Kamera USB lub wbudowana, co najmniej 720p i 30 fps | Kamera USB 1080p z automatycznym ustawianiem ostrości |
+| **Miejsce na dysku** | 1 GB wolnego miejsca | 2 GB wolnego miejsca |
+| **Ekran** | Rozdzielczość 1280 × 720 | Pełnoekranowy wyświetlacz co najmniej 1920 × 1080 |
+
+Do uruchomienia wymagane są Python 3.8 lub nowszy oraz biblioteki OpenCV, NumPy, Pillow, Tkinter, vcam, dlib i imutils. Efekt wymiany twarzy dodatkowo potrzebuje pliku `shape_predictor_68_face_landmarks.dat` oraz dwóch widocznych twarzy w kadrze.
+
+Projekt najlepiej działa przy dobrym, równomiernym oświetleniu oraz kamerze ustawionej na wysokości twarzy. Do pracy nie jest wymagany stały dostęp do internetu po pobraniu programu i jego zależności.
+
 ### Link do źródeł
 
 [Zobacz kod źródłowy na GitHub](https://github.com/blackbat13/py-camera-exp/blob/main/exp2.py)
